@@ -73,19 +73,14 @@ html body footer .container{background:transparent!important}
 <details id="modszertan-2024">
 <summary><span class="ts-year">2024</span><span class="ts-label">Önkormányzati választás<small>Budapesti főpolgármesteri verseny</small></span></summary>
 <div class="ts-content">
-<h5>Karácsony Gergely és Vitézy Dávid versenye</h5><p>A 2024-es főpolgármesteri előrejelzés bemeneti adatai Szentkirályi Alexandra visszalépését követő egyetlen kutatásból készült. Emellett a kutatás mellett a 2019-es EP választáson tapasztalt várható átszavazási hajlandóságát vizsgáltam az LMP és Momentum szavazóknak (akik vegyesen támogatották Karácsony Gergelyt és Vitézy Dávidot).</p>
-<!-- Ide illeszthető a hiteles 2024-es módszertan. -->
+<h5>Karácsony Gergely és Vitézy Dávid versenye</h5><p>A 2024-es főpolgármesteri előrejelzés bemeneti adatai Szentkirályi Alexandra visszalépését követő egyetlen kutatásból készült. A választás előtti napokban publikált kutatáson túl a 2019-es EP választások alapján készült egy becslés az LMP és Momentum szavazóinak átszavazási hajlandóságáról (akik vegyesen támogatották Karácsony Gergelyt és Vitézy Dávidot).</p>
 <p class="ts-source"><a href="https://web.archive.org/web/20250119231303/https://taktikaiszavazas.hu/modszertan">Eredeti teljes leírás</a></p>
 </div>
 </details>
 <details id="modszertan-2026">
-<summary><span class="ts-year">2026</span><span class="ts-label">Országgyűlési választás<small>Teljes módszertan leírása (eredeti szöveg)</small></span></summary>
+<summary><span class="ts-year">2026</span><span class="ts-label">Országgyűlési választás<small>Teljes módszertan leírása</small></span></summary>
 <div class="ts-content">
-<h5>A 2026-os országgyűlési választáshoz használt becslés módszertana</h5> 
 
-<br/>
-<p><strong>Utolsó frissítés: 2026. március 23.</strong></p>
-<br/>
 <p><strong>Bemeneti adatok</strong></p>
 
 <p>A választókerületi modell öt részből épül fel:</p>
@@ -127,9 +122,6 @@ html body footer .container{background:transparent!important}
 <br/>
 <p><strong>6. A kisebb pártok és egyéb jelöltek megléte</strong></p>
 <p>Jelenlegi feltételezések szerint az MKKP szavazóinak 20%-a átszavazat a Tisza egyéni jelöltjére, ahol pedig nincs MKKP jelölt, ott ez az arány 60%. Az egyéb független jelöltek - korábbi választásokon elért eredményeik alapján - 0.5-2%-nyi szavazatra számíthatnak. A modell külön kezeli néhány ismertebb egyéni jelölt eredményét, mint Simonka György, Czeglédy Csaba, Mirkóczki Ádám, és Jakab Péter, ők arányaiban magasabb szavazatarányra számíthatnak.</p>
-<p><strong>Egyéb megjegyzések</strong></p>
-<p>A modell a későbbiekben még módosulhat, különösen akkor, ha több információ derül ki az egyéni jelöltekről, illetve a kisebb pártok (DK, Mi Hazánk, és MKKP) átszavazási hajlandóságáról - vagyis hogy egyéni szavazatukat milyen arányban adják a Tisza és a Fidesz jelöltjeire.</p>
-<p class="ts-source"><a href="https://web.archive.org/web/20260411/https://taktikaiszavazas.hu/modszertan">Korabeli oldal keresése a Wayback Machine-ben</a> (a mentés elérhetősége nem ellenőrzött).</p>
 </div>
 </details>
 </section>
