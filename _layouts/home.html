@@ -72,14 +72,14 @@ const parliamentary = [
 ];
 // A jelöltek szavazataránya százalékban; a különbség az első mínusz a második.
 const mayoral = [
-  {year:'2019', first:'Tarlós', second:'Karácsony', estimateFirst:47.8, estimateSecond:47.1, actualFirst:50.9, actualSecond:44.1},
+  {year:'2019', first:'Karácsony', second:'Tarlós', estimateFirst:47.8, estimateSecond:47.1, actualFirst:50.9, actualSecond:44.1},
   {year:'2024', first:'Karácsony', second:'Vitézy', estimateFirst:48.7, estimateSecond:48.3, actualFirst:47.53, actualSecond:47.49}
 ];
 const margin = (a,b) => Number.isFinite(a)&&Number.isFinite(b) ? +(a-b).toFixed(2) : null;
 const opts = (axis) => ({responsive:true,maintainAspectRatio:false,plugins:{legend:{labels:{color:'#ffffff'}}},scales:{x:{ticks:{color:'#ffffff'},grid:{display:false}},y:{title:{display:true,text:axis,color:'#ffffff'},ticks:{color:'#ffffff'},grid:{color:'#ffffff25'}}}});
 if (typeof Chart !== 'undefined') {
   new Chart(document.getElementById('mandatumChart'),{type:'bar',data:{labels:parliamentary.map(d=>[d.year,d.party]),datasets:[{label:'Mandátumeltérés',data:parliamentary.map(d=>d.estimate===null||d.actual===null?null:d.estimate-d.actual),backgroundColor:'#bce5cd',borderRadius:5}]},options:opts('Mandátum')});
-  new Chart(document.getElementById('mayorChart'),{type:'bar',data:{labels:mayoral.map(d=>[d.year,d.first+" – "+d.second]),datasets:[{label:'Becslés',data:mayoral.map(d=>margin(d.estimateFirst,d.estimateSecond)),backgroundColor:'#bce5cd',borderRadius:5},{label:'Tényleges eredmény',data:mayoral.map(d=>margin(d.actualFirst,d.actualSecond)),backgroundColor:'#e5a5ad',borderRadius:5}]},options:{...opts('Különbség (százalékpont)'),scales:{...opts('').scales,y:{...opts('Különbség (százalékpont)').scales.y,}}}});
+  new Chart(document.getElementById('mayorChart'),{type:'bar',data:{labels:mayoral.map(d=>[d.year,d.first+" – "+d.second]),datasets:[{label:'Becsült különbség',data:mayoral.map(d=>margin(d.estimateFirst,d.estimateSecond)),backgroundColor:'#bce5cd',borderRadius:5},{label:'Tényleges különbség',data:mayoral.map(d=>margin(d.actualFirst,d.actualSecond)),backgroundColor:'#e5a5ad',borderRadius:5}]},options:{...opts('Különbség (százalékpont)'),scales:{...opts('').scales,y:{...opts('Különbség (százalékpont)').scales.y,}}}});
   if(parliamentary.some(d=>d.estimate!==null&&d.actual!==null)) document.getElementById('mandatumNote').textContent='Pozitív érték: felülbecslés; negatív érték: alulbecslés.';
   if(mayoral.some(d=>margin(d.estimateFirst,d.estimateSecond)!==null||margin(d.actualFirst,d.actualSecond)!==null)) document.getElementById('mayorNote').textContent='Pozitív érték: az elsőként megnevezett jelölt vezet; negatív: a második.';
 } else { document.querySelectorAll('.ts-chart').forEach(e=>e.textContent='A grafikon nem tölthető be.'); }
