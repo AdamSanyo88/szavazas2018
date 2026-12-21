@@ -35,8 +35,8 @@ html body footer .container, html body footer .row, html body footer .col { back
 html body footer::before, html body footer::after { background:transparent !important; }
 
 .ts-profile {display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:28px;align-items:start;}
-.ts-profile figure {margin:0;text-align:center;background:var(--ts-green2);padding:16px;border-radius:12px;}
-.ts-profile img {display:block;width:100%;max-width:320px;max-height:360px;object-fit:cover;border-radius:9px;margin:0 auto 14px;}
+.ts-profile figure {box-sizing:border-box;min-width:0;width:100%;max-width:352px;justify-self:center;margin:0;text-align:center;background:var(--ts-green2);padding:16px;border-radius:12px;overflow:hidden;}
+.ts-profile figure img {display:block !important;box-sizing:border-box;width:100% !important;max-width:100% !important;height:auto !important;max-height:none !important;object-fit:contain !important;object-position:center;border-radius:9px;margin:0 auto 14px !important;float:none !important;}
 .ts-profile figcaption {color:white;line-height:1.6;}
 .ts-publications {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin:24px 0 36px;}
 .ts-publications .card {margin:0;}
@@ -58,7 +58,7 @@ html body footer::before, html body footer::after { background:transparent !impo
 <p>2012-2016 között Angliában éltem és dolgoztam. 2014-2016 között angol politikai pártok kampányában segítettem, illetve a 2016-os Brexit népszavazásban az EU-párti kampány egyik önkéntes-koordinátora voltam Cambridge-ben.</p>
 <p>A politika és a mandátumbecslés a hobbim, a 2015-ös angliai választások óta foglalkozom választási előrejelzések kutatásával, felhasználásával. A választások előrejelzése mindig is érdekelt, Angliában ennek nagy hagyománya van, ezért is gondoltam, hogy létrehozom ezt az oldalt.</p>
 <p>Elérhetőség, sajtómegkeresés: <a href="mailto:taktikaiszavazas.hu@gmail.com">taktikaiszavazas.hu@gmail.com</a></p></div>
-<figure><img src="{{ '/images/adam_3.jpg' | relative_url }}" alt="Sanyó Ádám portréja"><figcaption><strong>Sanyó Ádám</strong><br>Adatelemző, választási előrejelzések készítője</figcaption></figure>
+<figure><img src="/images/adam_3.jpg" alt="Sanyó Ádám portréja"><figcaption><strong>Sanyó Ádám</strong><br>Adatelemző, választási előrejelzések készítője</figcaption></figure>
 </div></section>
 <h2 class="ts-about-heading">Publikációk és sajtómegjelenések</h2>
 <div class="ts-publications">

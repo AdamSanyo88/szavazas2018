@@ -66,14 +66,14 @@ html body footer::before, html body footer::after { background:transparent !impo
 <script>
 // ADATOK: a null értékek helyére kerülnek a saját számaid.
 const parliamentary = [
-  {year:'2018', party:'Fidesz–KDNP', estimate:null, actual:null},
-  {year:'2022', party:'Fidesz–KDNP', estimate:null, actual:null},
-  {year:'2026', party:'Tisza', estimate:null, actual:null}
+  {year:'2018', party:'Fidesz–KDNP', estimate:120, actual:133},
+  {year:'2022', party:'Fidesz–KDNP', estimate:121, actual:135},
+  {year:'2026', party:'Tisza', estimate:130, actual:141}
 ];
 // A jelöltek szavazataránya százalékban; a különbség az első mínusz a második.
 const mayoral = [
-  {year:'2019', first:'Tarlós', second:'Karácsony', estimateFirst:null, estimateSecond:null, actualFirst:null, actualSecond:null},
-  {year:'2024', first:'Karácsony', second:'Vitézy', estimateFirst:null, estimateSecond:null, actualFirst:null, actualSecond:null}
+  {year:'2019', first:'Tarlós', second:'Karácsony', estimateFirst:47.8, estimateSecond:47.1, actualFirst:50.9, actualSecond:44.1},
+  {year:'2024', first:'Karácsony', second:'Vitézy', estimateFirst:48.7, estimateSecond:48.3, actualFirst:47.53, actualSecond:47.49}
 ];
 const margin = (a,b) => Number.isFinite(a)&&Number.isFinite(b) ? +(a-b).toFixed(2) : null;
 const opts = (axis) => ({responsive:true,maintainAspectRatio:false,plugins:{legend:{labels:{color:'#ffffff'}}},scales:{x:{ticks:{color:'#ffffff'},grid:{display:false}},y:{title:{display:true,text:axis,color:'#ffffff'},ticks:{color:'#ffffff'},grid:{color:'#ffffff25'}}}});
