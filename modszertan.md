@@ -15,9 +15,9 @@ permalink: /modszertan
 body{background:var(--ts-bg);color:#203b33}
 html body nav,html body nav .nav-wrapper,html body footer.page-footer,html body footer .footer-copyright{background:var(--ts-red)!important;color:#fff!important}
 html body footer .container{background:transparent!important}
-.ts-method{margin:24px auto 40px;max-width:1000px}
-.ts-method h1{font-size:clamp(2rem,4vw,2.8rem);font-weight:700;margin:0 0 12px}
-.ts-method-intro{line-height:1.7;margin-bottom:26px}
+.ts-method{margin:0 0 40px;max-width:none}
+.ts-method .ts-about-heading {margin:24px 0 8px;font-size:2.4rem;font-weight:700;}
+.ts-method-intro{line-height:1.75;margin-bottom:12px !important}
 .ts-method details{background:var(--ts-green)!important;color:#fff!important;border-radius:14px;overflow:hidden;margin:0 0 16px;box-shadow:0 4px 14px #18382c20}
 .ts-method summary{display:flex;align-items:center;gap:20px;padding:24px;cursor:pointer;list-style:none;color:#fff!important}
 .ts-method summary::-webkit-details-marker{display:none}
@@ -40,7 +40,7 @@ html body footer .container{background:transparent!important}
 @media(max-width:600px){.ts-method summary{padding:18px;gap:12px}.ts-method .ts-year{font-size:1.55rem}.ts-method .ts-label{font-size:1rem}.ts-method .ts-content{padding:18px}}
 </style>
 <section class="ts-method">
-<h1 class="page-title">{{ page.title | escape }}</h1>
+<h1 class="ts-about-heading">{{ page.title | escape }}</h1>
 <p class="ts-method-intro">A választási előrejelzések módszertanának fejlődése 2018-tól 2026-ig. Az egyes választásokhoz tartozó leírások a panelekre kattintva nyithatók meg.</p>
 <details id="modszertan-2018">
 <summary><span class="ts-year">2018</span><span class="ts-label">Országgyűlési választás<small>Választókerületi becslés és taktikai átszavazás</small></span></summary>
