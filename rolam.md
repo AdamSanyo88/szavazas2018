@@ -58,7 +58,7 @@ html body footer::before, html body footer::after { background:transparent !impo
 <p>2012-2016 között Angliában éltem és dolgoztam. 2014-2016 között angol politikai pártok kampányában segítettem, illetve a 2016-os Brexit népszavazásban az EU-párti kampány egyik önkéntes-koordinátora voltam Cambridge-ben.</p>
 <p>A politika és a mandátumbecslés a hobbim, a 2015-ös angliai választások óta foglalkozom választási előrejelzések kutatásával, felhasználásával. A választások előrejelzése mindig is érdekelt, Angliában ennek nagy hagyománya van, ezért is gondoltam, hogy létrehozom ezt az oldalt.</p>
 <p>Elérhetőség, sajtómegkeresés: <a href="mailto:taktikaiszavazas.hu@gmail.com">taktikaiszavazas.hu@gmail.com</a></p></div>
-<figure><img src="/images/adam_3.jpg" alt="Sanyó Ádám portréja"><figcaption><strong>Sanyó Ádám</strong><br>Adatelemző, választási előrejelzések készítője</figcaption></figure>
+<figure><img src="/images/adam_3.jpg" alt="Sanyó Ádám portréja"><figcaption><strong>Sanyó Ádám</strong><br>Adatelemző</figcaption></figure>
 </div></section>
 <h2 class="ts-about-heading">Publikációk és sajtómegjelenések</h2>
 <div class="ts-publications">
