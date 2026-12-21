@@ -48,7 +48,7 @@ html body footer .container{background:transparent!important}
 <h5>A modell alapjai</h5><p>A becslés a 2014-es választókerületi eredményekből indult ki. A módosított Uniform National Swing (UNS) modell országos támogatottsági változásokat vetített a 106 egyéni körzetre, a helyi viszonyokat is figyelembe véve.</p>
 <p>Az országos bemeneti adatok között a Republikon, a Publicus és a Závecz Research mérései szerepeltek. A Közös Ország Mozgalom körzeti kutatásai segítették a helyi eltérések és a jelöltek esélyeinek becslését.</p>
 <h5>Jelöltek és átszavazás</h5><p>A modell figyelembe vette a pártok közötti átszavazási hajlandóságot és a körzetek eltérő politikai szerkezetét. Az előrejelzések célja az egyéni mandátumok várható sorsának bemutatása volt. A szoros körzetek eredménye nagyobb bizonytalansággal járt.</p>
-<p class="ts-source">Forrás: <a href="https://atlatszo.hu/kozpenz/2018/03/27/eselyes-jeloltek-mit-kell-tudni-a-taktikai-szavazasra-buzdito-oldalakrol/">Átlátszó, 2018. március 27.</a> · <a href="https://www.etd.ceu.edu/2018/sanyo_adam.pdf">Sanyó Ádám, 2018-as CEU-dolgozat</a> · <a href="https://index.hu/belfold/2018/valasztas/2018/03/29/taktikai_oldalak/">Index, 2018. március 29.</a></p>
+<p class="ts-source">Forrás: <a href="https://atlatszo.hu/kozpenz/2018/03/27/eselyes-jeloltek-mit-kell-tudni-a-taktikai-szavazasra-buzdito-oldalakrol/">Átlátszó, 2018. március 27.</a> · <a href="https://openresearch.ceu.edu/server/api/core/bitstreams/cabf6e17-5475-4925-845e-291f3a07edd4/content">Sanyó Ádám, 2018-as CEU-dolgozat</a> · <a href="https://index.hu/belfold/2018/valasztas/2018/03/29/taktikai_oldalak/">Index, 2018. március 29.</a></p>
 </div>
 </details>
 <details id="modszertan-2019">
@@ -58,7 +58,7 @@ html body footer .container{background:transparent!important}
 <p>A főpolgármesteri prognózis közvélemény-kutatásokat is felhasznált. A részvételi feltételezésekben a 2019-es EP-választás mozgósítása szolgált viszonyítási pontként. Fontos tényező volt, hogy az ellenzéki pártok szavazói milyen arányban támogatják Karácsony Gergelyt.</p>
 <h5>A becslés frissítése</h5><p>A választás előtti Publicus-kutatás alapján módosult a Momentum szavazóinak várható hozzájárulása, ami a becslésben Karácsony javára fordította a szűk különbséget. A prognózis feltételes volt: a részvételi és átszavazási feltételezések teljesülésétől függött.</p>
 <p class="ts-source">Forrás: <a href="https://merce.hu/2019/02/21/visszanyerheto-e-a-fovaros-a-fidesztol/">Sanyó Ádám, Mérce, 2019. február 21.</a> · <a href="https://nepszava.hu/3053441_mar-karacsony-gyozelmet-josolja-a-taktikaiszavazas">Népszava, 2019. október 13.</a></p>
-<p class="ts-source"><a href="https://web.archive.org/web/20191018072334/https://taktikaiszavazas.hu/modszertan>Eredeti teljes leírás</a></p>
+<p class="ts-source"><a href="https://web.archive.org/web/20191018072334/https://taktikaiszavazas.hu/modszertan">Eredeti teljes leírás</a></p>
 </div>
 </details>
 <details id="modszertan-2022">
@@ -66,7 +66,7 @@ html body footer .container{background:transparent!important}
 <div class="ts-content">
 <h5>Országos támogatottság</h5><p>A modell a közös ellenzék és a Fidesz országos támogatottságához Tóka Gábor Vox Populi előrejelzéseit használta.</p>
 <h5>Választókerületi korrekció</h5><p>A 2018-as országgyűlési, a 2019-es EP- és a 2019-es önkormányzati választás eredményeinek súlyozásával becsülte meg, hogy egy adott körzetben a két politikai oldal mennyivel teljesíthet jobban vagy rosszabbul a saját országos átlagánál. A konkrét súlyok a hozzáférhető részletből nem állapíthatók meg.</p>
-<p class="ts-source">Forrás: ·<a href="https://www.facebook.com/valasztasi.kalauz">Vox Populi</a></p>
+<p class="ts-source">Forrás: <a href="https://www.facebook.com/valasztasi.kalauz">Vox Populi</a></p>
 <p class="ts-source"><a href="https://web.archive.org/web/20220404063832/https://taktikaiszavazas.hu/modszertan">Eredeti teljes leírás</a></p>
 </div>
 </details>
@@ -75,7 +75,7 @@ html body footer .container{background:transparent!important}
 <div class="ts-content">
 <h5>Karácsony Gergely és Vitézy Dávid versenye</h5><p>A 2024-es főpolgármesteri előrejelzés bemeneti adatai Szentkirályi Alexandra visszalépését követő egyetlen kutatásból készült. Emellett a kutatás mellett a 2019-es EP választáson tapasztalt várható átszavazási hajlandóságát vizsgáltam az LMP és Momentum szavazóknak (akik vegyesen támogatották Karácsony Gergelyt és Vitézy Dávidot).</p>
 <!-- Ide illeszthető a hiteles 2024-es módszertan. -->
-<p class="ts-source"><a href="https://web.archive.org/web/20250119231303/https://taktikaiszavazas.hu/modszertan">Eredeti teljes leírás</p>
+<p class="ts-source"><a href="https://web.archive.org/web/20250119231303/https://taktikaiszavazas.hu/modszertan">Eredeti teljes leírás</a></p>
 </div>
 </details>
 <details id="modszertan-2026">
