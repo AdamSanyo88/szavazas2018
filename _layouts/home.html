@@ -28,6 +28,11 @@ nav a, footer a, footer p, footer h5 { color:white !important; }
 .ts-note { font-size:.9rem; opacity:.9; }
 .ts-about p { line-height:1.75; margin-bottom:12px !important; }
 @media(max-width:700px){ .ts-grid {grid-template-columns:1fr;} .ts-panel .card-content{padding:18px;} .ts-chart{height:280px;} }
+
+/* Uniform footer, including Materialize utility classes and copyright strip. */
+html body footer, html body footer.page-footer, html body .page-footer, html body .page-footer .footer-copyright, html body footer .footer-copyright, html body footer [class*="darken-"], html body footer [class*="lighten-"] { background: #842f3c !important; background-image:none !important; color:#fff !important; box-shadow:none !important; }
+html body footer .container, html body footer .row, html body footer .col { background:transparent !important; }
+html body footer::before, html body footer::after { background:transparent !important; }
 </style>
 <section class="container ts-hero center">
   <a href="../"><img src="images/2019_logo_2_200x200.png" alt="taktikaiszavazas.hu"></a>
@@ -45,9 +50,9 @@ nav a, footer a, footer p, footer h5 { color:white !important; }
     </div></section>
     <section class="card ts-panel"><div class="card-content">
       <h5>Főpolgármester-választások</h5>
-      <p>Becsült és tényleges szavazatarány (%)</p>
-      <div class="ts-chart"><canvas id="mayorChart" role="img" aria-label="Főpolgármester-jelöltek becsült és tényleges szavazataránya"></canvas></div>
-      <p class="ts-note" id="mayorNote">A becslések és eredmények feltöltés alatt állnak.</p>
+      <p>A két jelölt közötti becsült és tényleges különbség (százalékpont)</p>
+      <div class="ts-chart"><canvas id="mayorChart" role="img" aria-label="A két jelölt közötti becsült és tényleges különbség"></canvas></div>
+      <p class="ts-note" id="mayorNote">Az adatok feltöltés alatt állnak. Pozitív érték: az első jelölt vezet; negatív: a második.</p>
     </div></section>
   </div>
   <section class="card ts-panel" style="margin-top:24px"><div class="card-content">
@@ -61,20 +66,21 @@ nav a, footer a, footer p, footer h5 { color:white !important; }
 <script>
 // ADATOK: a null értékek helyére kerülnek a saját számaid.
 const parliamentary = [
-  {year:'2018', estimate:null, actual:null},
-  {year:'2022', estimate:null, actual:null},
-  {year:'2026', estimate:null, actual:null}
+  {year:'2018', party:'Fidesz–KDNP', estimate:null, actual:null},
+  {year:'2022', party:'Fidesz–KDNP', estimate:null, actual:null},
+  {year:'2026', party:'Tisza', estimate:null, actual:null}
 ];
-// Példa a sor formátumára: {label:'2019 – Jelölt neve', estimate:null, actual:null}
+// A jelöltek szavazataránya százalékban; a különbség az első mínusz a második.
 const mayoral = [
-  {label:'2019 – győztes', estimate:null, actual:null},
-  {label:'2024 – győztes', estimate:null, actual:null}
+  {year:'2019', first:'Tarlós', second:'Karácsony', estimateFirst:null, estimateSecond:null, actualFirst:null, actualSecond:null},
+  {year:'2024', first:'Karácsony', second:'Vitézy', estimateFirst:null, estimateSecond:null, actualFirst:null, actualSecond:null}
 ];
+const margin = (a,b) => Number.isFinite(a)&&Number.isFinite(b) ? +(a-b).toFixed(2) : null;
 const opts = (axis) => ({responsive:true,maintainAspectRatio:false,plugins:{legend:{labels:{color:'#ffffff'}}},scales:{x:{ticks:{color:'#ffffff'},grid:{display:false}},y:{title:{display:true,text:axis,color:'#ffffff'},ticks:{color:'#ffffff'},grid:{color:'#ffffff25'}}}});
 if (typeof Chart !== 'undefined') {
-  new Chart(document.getElementById('mandatumChart'),{type:'bar',data:{labels:parliamentary.map(d=>d.year),datasets:[{label:'Mandátumeltérés',data:parliamentary.map(d=>d.estimate===null||d.actual===null?null:d.estimate-d.actual),backgroundColor:'#bce5cd',borderRadius:5}]},options:opts('Mandátum')});
-  new Chart(document.getElementById('mayorChart'),{type:'bar',data:{labels:mayoral.map(d=>d.label),datasets:[{label:'Becslés',data:mayoral.map(d=>d.estimate),backgroundColor:'#bce5cd',borderRadius:5},{label:'Tényleges eredmény',data:mayoral.map(d=>d.actual),backgroundColor:'#e5a5ad',borderRadius:5}]},options:{...opts('Szavazatarány (%)'),scales:{...opts('').scales,y:{...opts('Szavazatarány (%)').scales.y,min:0,max:100}}}});
+  new Chart(document.getElementById('mandatumChart'),{type:'bar',data:{labels:parliamentary.map(d=>[d.year,d.party]),datasets:[{label:'Mandátumeltérés',data:parliamentary.map(d=>d.estimate===null||d.actual===null?null:d.estimate-d.actual),backgroundColor:'#bce5cd',borderRadius:5}]},options:opts('Mandátum')});
+  new Chart(document.getElementById('mayorChart'),{type:'bar',data:{labels:mayoral.map(d=>[d.year,d.first+" – "+d.second]),datasets:[{label:'Becslés',data:mayoral.map(d=>margin(d.estimateFirst,d.estimateSecond)),backgroundColor:'#bce5cd',borderRadius:5},{label:'Tényleges eredmény',data:mayoral.map(d=>margin(d.actualFirst,d.actualSecond)),backgroundColor:'#e5a5ad',borderRadius:5}]},options:{...opts('Különbség (százalékpont)'),scales:{...opts('').scales,y:{...opts('Különbség (százalékpont)').scales.y,}}}});
   if(parliamentary.some(d=>d.estimate!==null&&d.actual!==null)) document.getElementById('mandatumNote').textContent='Pozitív érték: felülbecslés; negatív érték: alulbecslés.';
-  if(mayoral.some(d=>d.estimate!==null||d.actual!==null)) document.getElementById('mayorNote').textContent='A becslés és a tényleges eredmény összehasonlítása.';
+  if(mayoral.some(d=>margin(d.estimateFirst,d.estimateSecond)!==null||margin(d.actualFirst,d.actualSecond)!==null)) document.getElementById('mayorNote').textContent='Pozitív érték: az elsőként megnevezett jelölt vezet; negatív: a második.';
 } else { document.querySelectorAll('.ts-chart').forEach(e=>e.textContent='A grafikon nem tölthető be.'); }
 </script>
