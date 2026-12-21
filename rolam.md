@@ -62,13 +62,23 @@ html body footer::before, html body footer::after { background:transparent !impo
 </div></section>
 <h2 class="ts-about-heading">Publikációk és sajtómegjelenések</h2>
 <div class="ts-publications">
-<section class="card ts-panel"><div class="card-content"><h3 class="card-title">Saját cikkeim</h3><p>2019-es önkormányzati választás</p>
-<div class="ts-entry"><a href="https://merce.hu/2019/04/07/ellenzeki-eselyek-a-megyei-jogu-varosokban">Ellenzéki esélyek megyei jogú városokban &#8599;</a><small>Mérce.hu </small></div>
-<div class="ts-entry"><a href="https://merce.hu/2019/02/21/visszanyerheto-e-a-fovaros-a-fidesztol">Visszanyerhető-e a főváros a Fidesztől? &#8599;</a><small>Mérce.hu </small></div>
-<div class="ts-entry"><a href="https://merce.hu/2019/03/31/a-2276-onkormanyzati-kepviselohely-varhato-sorsa/">2276 önkormányzati képviselőhely várható sorsa &#8599;</a><small>Mérce.hu </small></div>
-<div class="ts-entry"><a href="https://merce.hu/2019/06/08/az-ellenzeki-eroviszonyok-az-ep-valasztasok-utan//">Ellenzéki erőviszonyok az EP-választások után &#8599;</a><small>Mérce.hu </small></div></div></section>
+<section class="card ts-panel"><div class="card-content"><h3 class="card-title">Saját cikkeim</h3>
+<div class="ts-entry"><a href="https://merce.hu/2024/06/19/2014-ota-nem-latott-melysegekben-a-fidesz-mire-szamithatunk-2026-os-valasztason/">2014 óta nem látott mélységekben a Fidesz, mire számíthatunk 2026-os választáson? &#8599;</a><small>Mérce.hu · 2024. június 19.</small></div>
+<div class="ts-entry"><a href="https://jelen.media/elvesztett-panelek-nem-csak-3145/">Elvesztett panelek – Nem csak a falvakban erősödött a Fidesz &#8599;</a><small>Jelen · 2022. április 23.</small></div>
+<div class="ts-entry"><a href="https://merce.hu/2020/02/25/idokozi-valasztasok-nincs-meglepetes-de-ket-ev-sok-ido-a-politikaban/">Időközi választások: nincs meglepetés, de két év sok idő a politikában &#8599;</a><small>Mérce.hu · 2020. február 25.</small></div>
+<div class="ts-entry"><a href="https://merce.hu/2019/10/30/messze-meg-a-fordulat-az-onkormanyzati-valasztasok-eredmenye-orszaggyulesi-valasztokeruleti-bontasban/">Messze még a fordulat – az önkormányzati választások eredménye országgyűlési választókerületi bontásban &#8599;</a><small>Mérce.hu · 2019. október 30.</small></div>
+<div class="ts-entry"><a href="https://merce.hu/2019/08/24/mennyit-szamit-a-polgarmester-szemelye-eselyek-50-nap-mulva/">Mennyit számít a polgármester személye? – Esélyek 50 nap múlva &#8599;</a><small>Mérce.hu · 2019. augusztus 24.</small></div>
+<div class="ts-entry"><a href="https://merce.hu/2019/06/08/az-ellenzeki-eroviszonyok-az-ep-valasztasok-utan/">Az ellenzéki erőviszonyok az EP-választások után &#8599;</a><small>Mérce.hu · 2019. június 8.</small></div>
+<div class="ts-entry"><a href="https://merce.hu/2019/04/07/ellenzeki-eselyek-a-megyei-jogu-varosokban/">Ellenzéki esélyek a megyei jogú városokban &#8599;</a><small>Mérce.hu · 2019. április 7.</small></div>
+<div class="ts-entry"><a href="https://merce.hu/2019/03/31/a-2276-onkormanyzati-kepviselohely-varhato-sorsa/">A 2276 önkormányzati képviselőhely várható sorsa &#8599;</a><small>Mérce.hu · 2019. március 31.</small></div>
+<div class="ts-entry"><a href="https://merce.hu/2019/02/21/visszanyerheto-e-a-fovaros-a-fidesztol/">Visszanyerhető-e a főváros a Fidesztől? &#8599;</a><small>Mérce.hu · 2019. február 21.</small></div>
+</div></section>
 <section class="card ts-panel"><div class="card-content"><h3 class="card-title">Cikkek és tanulmányok az oldalról</h3>
-<div class="ts-entry"><a href="https://444.hu/2018/03/24/honnan-tudhatjuk-hogy-ki-az-eselyes-ellenzeki-jelolt">Honnan tudhatjuk, hogy ki az esélyes ellenzéki jelölt? &#8599;</a><small>444.hu </small></div>
-<div class="ts-entry"><a href="https://merce.hu/2018/04/11/a-taktikai-szavazas-lett-a-rendszervaltas-utani-magyar-politika-egyik-legnagyobb-mozgalma/">A taktikai szavazás lett a rendszerváltás utáni magyar politika egyik legnagyobb mozgalma &#8599;</a><small>Mérce.hu </small></div>
-<div class="ts-entry">Böcskei Balázs és Szabó Andrea: Várakozások és valóságok - Parlamenti választás 2018 (Napvilág Kiadó) - több tanulmány is elemzi a taktikai szavazás hatásait</div>
-<div class="ts-entry"><a href="https://www.szabadeuropa.hu/a/tiz-tizenot-valasztokeruletben-kevesebb-mint-ezer-szavazat-fog-donteni/31519241.html">Tíz-tizenöt választókerületben kevesebb mint ezer szavazat fog dönteni &#8599;</a><small>Szabad Európa  (2021 októberi interjú)</small></div></div></section></div></section>
+<div class="ts-entry"><a href="https://jelen.media/a-mozgositas-a-donto-2813/">Sanyó Ádám: Sosem volt még ekkora jelentősége a kampánynak &#8599;</a><small>Jelen – interjú · 2022. február 2.</small></div>
+<div class="ts-entry"><a href="https://www.szabadeuropa.hu/a/tiz-tizenot-valasztokeruletben-kevesebb-mint-ezer-szavazat-fog-donteni/31519241.html">Tíz-tizenöt választókerületben kevesebb mint ezer szavazat fog dönteni &#8599;</a><small>Szabad Európa – interjú · 2021. október</small></div>
+<div class="ts-entry">Böcskei Balázs és Szabó Andrea: Várakozások és valóságok - Parlamenti választás 2018 (Napvilág Kiadó) - több tanulmány is elemzi a taktikai szavazás hatásait<small>Napvilág Kiadó · 2018</small></div>
+<div class="ts-entry"><a href="https://merce.hu/2018/04/11/a-taktikai-szavazas-lett-a-rendszervaltas-utani-magyar-politika-egyik-legnagyobb-mozgalma/">A taktikai szavazás lett a rendszerváltás utáni magyar politika egyik legnagyobb mozgalma &#8599;</a><small>Mérce.hu · 2018. április 11.</small></div>
+<div class="ts-entry"><a href="https://444.hu/2018/03/24/honnan-tudhatjuk-hogy-ki-az-eselyes-ellenzeki-jelolt">Honnan tudhatjuk, hogy ki az esélyes ellenzéki jelölt? &#8599;</a><small>444.hu · 2018. március 24.</small></div>
+</div></section>
+</div>
+</section>
