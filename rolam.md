@@ -10,10 +10,29 @@ permalink: /rolam
 
   gtag('config', 'UA-45281172-4');
 </script>
+<style>
+:root { --ts-red:#842f3c; --ts-green:#204c40; --ts-green2:#306253; --ts-bg:#f3f5f2; --ts-link:#bce5cd; }
+body { background:var(--ts-bg); color:#203b33; }
+nav, nav .nav-wrapper, footer, footer.page-footer, .page-footer .footer-copyright { background-color:var(--ts-red) !important; color:white !important; }
+nav a, footer a, footer p, footer h5 { color:white !important; }
+.card.ts-panel { background:var(--ts-green) !important; color:white !important; border-radius:14px; box-shadow:0 5px 18px #18382c20; overflow:hidden; }
+.ts-panel p, .ts-panel h2, .ts-panel h3, .ts-panel h5, .ts-panel .card-title { color:white !important; }
+.ts-panel a { color:var(--ts-link) !important; text-decoration:underline; }
+.ts-panel .card-content { padding:26px; }
+.ts-hero { padding:32px 0 20px; }
+.ts-hero img { width:100px; height:auto; }
+.ts-hero h1 { font-size:clamp(2rem,4vw,3rem); margin:12px 0; font-weight:700; }
+.ts-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:22px; align-items:stretch; }
+.ts-grid .card { margin:0; }
+.ts-chart { position:relative; height:310px; margin:22px 0 8px; }
+.ts-note { font-size:.9rem; opacity:.9; }
+.ts-about p { line-height:1.75; margin-bottom:12px !important; }
+@media(max-width:700px){ .ts-grid {grid-template-columns:1fr;} .ts-panel .card-content{padding:18px;} .ts-chart{height:280px;} }
+</style>
 <h1 class="page-title">{{ page.title | escape }}</h1>
 
  <div class="row">
-        <div class="col l7 card light-green lighten-4">
+        <div class="col s12 l7 card ts-panel ts-about">
         
 <div class="card-content">
           <span class="center card-title">Ki készíti az előrejelzéseket?</span>
@@ -31,7 +50,7 @@ permalink: /rolam
         </div>        
         </div>
 		
-		<div class="col l4 offset-l1 card light-green lighten-4">
+		<div class="col s12 l4 offset-l1 card ts-panel ts-about">
 		 <div class="card-content">
             <span class="center card-title">Cikkeim a 2019-es önkormányzati választás esélyeiről</span>
 <br/>

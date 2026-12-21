@@ -10,104 +10,71 @@ layout: default
 
   gtag('config', 'UA-45281172-4');
 </script>
-  <div class="section no-pad-bot" id="index-banner">
-   <div class="container">
-     <div class="row">
-<div class="col l3">
-  <a href="../"><img src="images/2019_logo_2_200x200.png"></a>
-  <a href="../"><h5><span style="color: black;">taktikaiszavazas.hu</span></h5></a>
-</div>
-
-<div class="col l7 offset-l1 center">
-  <h3 class="header center">Választás 2026</h3>
-  <h5 class="header center">2026. április 12.</h5>
-
-  <!-- COUNTDOWN -->
-  <h5 id="valasztas-countdown" class="header center"></h5>
-</div>
-
+<style>
+:root { --ts-red:#842f3c; --ts-green:#204c40; --ts-green2:#306253; --ts-bg:#f3f5f2; --ts-link:#bce5cd; }
+body { background:var(--ts-bg); color:#203b33; }
+nav, nav .nav-wrapper, footer, footer.page-footer, .page-footer .footer-copyright { background-color:var(--ts-red) !important; color:white !important; }
+nav a, footer a, footer p, footer h5 { color:white !important; }
+.card.ts-panel { background:var(--ts-green) !important; color:white !important; border-radius:14px; box-shadow:0 5px 18px #18382c20; overflow:hidden; }
+.ts-panel p, .ts-panel h2, .ts-panel h3, .ts-panel h5, .ts-panel .card-title { color:white !important; }
+.ts-panel a { color:var(--ts-link) !important; text-decoration:underline; }
+.ts-panel .card-content { padding:26px; }
+.ts-hero { padding:32px 0 20px; }
+.ts-hero img { width:100px; height:auto; }
+.ts-hero h1 { font-size:clamp(2rem,4vw,3rem); margin:12px 0; font-weight:700; }
+.ts-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:22px; align-items:stretch; }
+.ts-grid .card { margin:0; }
+.ts-chart { position:relative; height:310px; margin:22px 0 8px; }
+.ts-note { font-size:.9rem; opacity:.9; }
+.ts-about p { line-height:1.75; margin-bottom:12px !important; }
+@media(max-width:700px){ .ts-grid {grid-template-columns:1fr;} .ts-panel .card-content{padding:18px;} .ts-chart{height:280px;} }
+</style>
+<section class="container ts-hero center">
+  <a href="../"><img src="images/2019_logo_2_200x200.png" alt="taktikaiszavazas.hu"></a>
+  <h1>Választási előrejelzések</h1>
+  <p>taktikaiszavazas.hu – korábbi becslések és választási eredmények</p>
+</section>
+<main class="container" style="padding-bottom:36px">
+  <h4>Hogyan teljesítettek a becslések?</h4>
+  <div class="ts-grid">
+    <section class="card ts-panel"><div class="card-content">
+      <h5>Országgyűlési választások</h5>
+      <p>Eltérés a győztes párt tényleges mandátumszámától</p>
+      <div class="ts-chart"><canvas id="mandatumChart" role="img" aria-label="Becsült mínusz tényleges mandátumszám"></canvas></div>
+      <p class="ts-note" id="mandatumNote">A becslési adatok feltöltés alatt állnak. Pozitív érték: felülbecslés; negatív érték: alulbecslés.</p>
+    </div></section>
+    <section class="card ts-panel"><div class="card-content">
+      <h5>Főpolgármester-választások</h5>
+      <p>Becsült és tényleges szavazatarány (%)</p>
+      <div class="ts-chart"><canvas id="mayorChart" role="img" aria-label="Főpolgármester-jelöltek becsült és tényleges szavazataránya"></canvas></div>
+      <p class="ts-note" id="mayorNote">A becslések és eredmények feltöltés alatt állnak.</p>
+    </div></section>
+  </div>
+  <section class="card ts-panel" style="margin-top:24px"><div class="card-content">
+    <h5>Hogyan készültek a becslések?</h5>
+    <!-- Ide kerül a saját módszertani összefoglalód. -->
+    <p>A becslések módszertanának rövid bemutatása hamarosan.</p>
+    <p style="margin-top:14px"><a href="../modszertan">Az előrejelzés részletes módszertana</a></p>
+  </div></section>
+</main>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.8/dist/chart.umd.min.js"></script>
 <script>
-  (function () {
-    const targetDate = new Date("2026-04-12T04:00:00Z");
-    const now = new Date();
-    let diff = targetDate - now;
-
-    const countdownEl = document.getElementById("valasztas-countdown");
-
-    if (diff <= 0) {
-      countdownEl.textContent = "A választás napja elérkezett";
-      return;
-    }
-
-    const minutesTotal = Math.floor(diff / (1000 * 60));
-    const days = Math.floor(minutesTotal / (60 * 24));
-    const hours = Math.floor((minutesTotal - days * 24 * 60) / 60);
-    const minutes = minutesTotal % 60;
-
-    countdownEl.textContent =
-	 "Még " +
-      days + " nap " +
-      hours + " óra " +
-      minutes + " perc";
-  })();
+// ADATOK: a null értékek helyére kerülnek a saját számaid.
+const parliamentary = [
+  {year:'2018', estimate:null, actual:null},
+  {year:'2022', estimate:null, actual:null},
+  {year:'2026', estimate:null, actual:null}
+];
+// Példa a sor formátumára: {label:'2019 – Jelölt neve', estimate:null, actual:null}
+const mayoral = [
+  {label:'2019 – győztes', estimate:null, actual:null},
+  {label:'2024 – győztes', estimate:null, actual:null}
+];
+const opts = (axis) => ({responsive:true,maintainAspectRatio:false,plugins:{legend:{labels:{color:'#ffffff'}}},scales:{x:{ticks:{color:'#ffffff'},grid:{display:false}},y:{title:{display:true,text:axis,color:'#ffffff'},ticks:{color:'#ffffff'},grid:{color:'#ffffff25'}}}});
+if (typeof Chart !== 'undefined') {
+  new Chart(document.getElementById('mandatumChart'),{type:'bar',data:{labels:parliamentary.map(d=>d.year),datasets:[{label:'Mandátumeltérés',data:parliamentary.map(d=>d.estimate===null||d.actual===null?null:d.estimate-d.actual),backgroundColor:'#bce5cd',borderRadius:5}]},options:opts('Mandátum')});
+  new Chart(document.getElementById('mayorChart'),{type:'bar',data:{labels:mayoral.map(d=>d.label),datasets:[{label:'Becslés',data:mayoral.map(d=>d.estimate),backgroundColor:'#bce5cd',borderRadius:5},{label:'Tényleges eredmény',data:mayoral.map(d=>d.actual),backgroundColor:'#e5a5ad',borderRadius:5}]},options:{...opts('Szavazatarány (%)'),scales:{...opts('').scales,y:{...opts('Szavazatarány (%)').scales.y,min:0,max:100}}}});
+  if(parliamentary.some(d=>d.estimate!==null&&d.actual!==null)) document.getElementById('mandatumNote').textContent='Pozitív érték: felülbecslés; negatív érték: alulbecslés.';
+  if(mayoral.some(d=>d.estimate!==null||d.actual!==null)) document.getElementById('mayorNote').textContent='A becslés és a tényleges eredmény összehasonlítása.';
+} else { document.querySelectorAll('.ts-chart').forEach(e=>e.textContent='A grafikon nem tölthető be.'); }
 </script>
-      </div>
-	  </div>
-
-	  
-  <div class="container">
-<div class="row">
-	
-	      <div class="row">
-<div class="col s12 l6">
-<h5>Végső becslés (szavazatok)</h5>
-<iframe title="Becsült belföldi listás szavazatok száma" aria-label="Column Chart" id="datawrapper-chart-bIxCE" src="https://datawrapper.dwcdn.net/bIxCE/1/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="495" data-external="1"></iframe><script type="text/javascript">window.addEventListener("message",function(a){if(void 0!==a.data["datawrapper-height"]){var e=document.querySelectorAll("iframe");for(var t in a.data["datawrapper-height"])for(var r,i=0;r=e[i];i++)if(r.contentWindow===a.source){var d=a.data["datawrapper-height"][t]+"px";r.style.height=d}}});</script>
-
-
-<br/>
-<br/>
-
-<h5>Választókerületi becslés (április 10.)</h5>
-<iframe title="Választókerületi becslés (végső)" aria-label="Choropleth map" id="datawrapper-chart-QBFHb" src="https://datawrapper.dwcdn.net/QBFHb/34/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="562" data-external="1"></iframe><script type="text/javascript">window.addEventListener("message",function(a){if(void 0!==a.data["datawrapper-height"]){var e=document.querySelectorAll("iframe");for(var t in a.data["datawrapper-height"])for(var r,i=0;r=e[i];i++)if(r.contentWindow===a.source){var d=a.data["datawrapper-height"][t]+"px";r.style.height=d}}});</script>
-
-
-<br/>
-<br/>
-	
-</div> 
-<div class="col s12 l12">
-<iframe title="Becsült egyéni választókerületi szavazatszámok" aria-label="Table" id="datawrapper-chart-KpYvD" src="https://datawrapper.dwcdn.net/KpYvD/1/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="2006" data-external="1"></iframe><script type="text/javascript">window.addEventListener("message",function(a){if(void 0!==a.data["datawrapper-height"]){var e=document.querySelectorAll("iframe");for(var t in a.data["datawrapper-height"])for(var r,i=0;r=e[i];i++)if(r.contentWindow===a.source){var d=a.data["datawrapper-height"][t]+"px";r.style.height=d}}});</script>
-</div>
-<br/>
-<br/>
-        <div class="col l8 offset-l2 card light-green lighten-4">
-        
-<div class="card-content">
-          <span class="card-title">Mi az oldal célja?</span>
-          <p>Az oldal a 2026-es országgyűlési választásra ad becsléseket a várható végeredménnyel kapcsolatban.</p>
-		  <br/>
-		  <p>Az előrejelzés működéséről az <a href="../modszertan">Előrejelzés módszertana</a> fül tartalmaz további információkat.</p>
-		  <br/>
-
-		  
-        </div>     
-        </div>
-		<br/>
-        <br/>
-
-
-  
-</div>
-<div class="container">
-		<div class="col s10">
-
-</div>
-		
- </div>
-    </div>
-	</div>
-	</div>
-     
-
-
-  
